@@ -158,6 +158,4 @@ The runs used these Hugging Face revisions, as recorded in the notebook logs. Th
 - GSM8K: `740312add88f781978c0658806c59bc2815b9866`
 - Qwen2.5-3B-Instruct: `aa8e72537993ba99e69dfaafa59ed015b17504d1`
 
-## Reference
 
-[8] Z. Li et al., "Quantization meets reasoning: Exploring and mitigating degradation of low-bit LLMs in mathematical reasoning," arXiv:2505.11574v4, 2025. https://arxiv.org/abs/2505.11574
