@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-11 18:16",
+  "Q_model": "/kaggle/working/coe549/qwen2.5-3b-gptq-w3g64",
+  "bits": 3,
+  "group_size": 64,
+  "dtype": "float16",
+  "decoding": "greedy",
+  "repetition_penalty": 1.0,
+  "batch_size": 32,
+  "order": "ids 0..1318",
+  "caps": {
+    "direct": 512,
+    "plan": 256,
+    "exec": 512
+  },
+  "prompts": {
+    "direct": "Solve the following math problem step by step. At the end, write the final answer as a number after '####'.\n\nProblem: {q}",
+    "plan": "You are the planner. Write a short numbered plan (at most 6 steps) for solving the problem below. Each step says WHAT to compute, referring to quantities by their names. Do NOT do any calculations, do NOT write any numbers, and do NOT give the answer. Stop after the plan.\n\nExample\nProblem: Natalia sold clips to 48 of her friends in April, and then she sold half as many clips in May. How many clips did Natalia sell altogether in April and May?\nPlan:\n1. Find the number of clips sold in May by taking half of the number sold in April.\n2. Add the clips sold in April and in May to get the total.\n\nNow write the plan for this problem.\nProblem: {q}\nPlan:",
+    "exec": "Here is a problem and a plan. Follow the plan step by step, doing all calculations. At the end, write the final answer as a number after '####'.\n\nProblem: {q}\n\nPlan:\n{plan}"
+  },
+  "extraction": "#### (incl. broken forms) -> \\boxed{} -> last number"
+}

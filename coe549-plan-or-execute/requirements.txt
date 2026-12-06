@@ -1,0 +1,12 @@
+# Versions used for all runs (Python 3.13.16, CUDA 13.0, NVIDIA T4)
+torch==2.14.1
+transformers==5.22.1
+gptqmodel==7.10.0
+accelerate==1.15.0
+datasets==5.2.0
+tokenizers==0.23.3
+safetensors==0.8.0
+triton==3.8.0
+numpy==2.5.4
+scipy==1.16.3
+matplotlib

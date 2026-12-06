@@ -1,0 +1,555 @@
+[
+ {
+  "planner": "FP",
+  "id": 51,
+  "leaked": [
+   3.0
+  ],
+  "lines": [
+   "Find the total distance traveled from 1 to 4 PM by multiplying the speed by the time (4 PM - 1 PM = 3 hours)."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 134,
+  "leaked": [
+   12.0
+  ],
+  "lines": [
+   "Find the total number of car washes Tom gets in a year by multiplying the number of car washes per month by 12 months."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 140,
+  "leaked": [
+   100.0
+  ],
+  "lines": [
+   "Calculate the percentage of semi-automatic cars by dividing the number of semi-automatic cars by the total number of cars and then multiplying by 100."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 192,
+  "leaked": [
+   0.3
+  ],
+  "lines": [
+   "Multiply the net number of trees after 10 years by 0.3 to find out how many trees die."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 277,
+  "leaked": [
+   60.0
+  ],
+  "lines": [
+   "Convert the total time from minutes to hours by dividing by 60."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 458,
+  "leaked": [
+   100.0
+  ],
+  "lines": [
+   "Compute the percentage of puppies with spots by dividing the total number of spotted puppies by the total number of puppies and then multiplying by 100."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 544,
+  "leaked": [
+   1.0,
+   5.0
+  ],
+  "lines": [
+   "Find the amount Brad gets by dividing the total amount by 5, since Brad's share plus Jeff's share equals 1 (or 100 dollars divided by 5)."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 572,
+  "leaked": [
+   4.0
+  ],
+  "lines": [
+   "Multiply the weekly total by 4 to find the monthly total of roses ordered."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 606,
+  "leaked": [
+   4.0,
+   12.0
+  ],
+  "lines": [
+   "Determine the total number of tire rotations Jeremy's car undergoes in a year by multiplying the monthly rotations by 12.",
+   "Find out how many rotations one tire can undergo by dividing the total rotations in a year by the number of tires (assuming a car has 4 tires)."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 857,
+  "leaked": [
+   2.0
+  ],
+  "lines": [
+   "Calculate the amount of water passing through the river on the second day by dividing the amount on the third day by 2.",
+   "Calculate the amount of water passing through the river on the first day by dividing the amount on the second day by 2."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 881,
+  "leaked": [
+   3.0
+  ],
+  "lines": [
+   "Calculate her current age by dividing her age in 10 years by 3."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 928,
+  "leaked": [
+   5.0
+  ],
+  "lines": [
+   "Divide the total number of Junebugs by the number of days (5) to find the average."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 934,
+  "leaked": [
+   2.0
+  ],
+  "lines": [
+   "Divide the combined total distance by 2 to find the average total distance spat."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 985,
+  "leaked": [
+   7.0
+  ],
+  "lines": [
+   "Calculate the total number of pretzels Edgar's brother eats in a week by multiplying the daily amount by 7."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 1030,
+  "leaked": [
+   100.0
+  ],
+  "lines": [
+   "Subtract the probability calculated in  from 100% to find the probability that Marcus will have to turn in his homework."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 1048,
+  "leaked": [
+   1.0
+  ],
+  "lines": [
+   "Compute the depreciation factor for each year (1 - depreciation rate)."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 1052,
+  "leaked": [
+   100.0
+  ],
+  "lines": [
+   "Find the number of people on the train after the second stop by subtracting 50 from the number after the first stop and then adding twice that number (which is 100)."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 1066,
+  "leaked": [
+   40.0
+  ],
+  "lines": [
+   "Calculate the number of pizzas eaten by the football team by finding 80% of the 40 pizzas they ordered (since they ordered twice as many as the glee club)."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 1170,
+  "leaked": [
+   3.0
+  ],
+  "lines": [
+   "Divide the combined amount of red, white, and purple paint by 3 to find the amount of red paint used."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 1226,
+  "leaked": [
+   2.0,
+   10.0
+  ],
+  "lines": [
+   "Determine the total cost of adding nail art by multiplying the cost per nail by the number of nails (10 fingers * 2 nails per finger)."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 1234,
+  "leaked": [
+   4.0
+  ],
+  "lines": [
+   "Find the total number of novels Regina has written this year by multiplying the number of novels from last year by 4, since 9 novels represent 3 quarters of this year's total."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 1238,
+  "leaked": [
+   52.0
+  ],
+  "lines": [
+   "Compute the total cost of making macaroni and cheese for one year by multiplying the weekly cost by 52 (assuming 52 weeks in a year)."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 1263,
+  "leaked": [
+   3.0
+  ],
+  "lines": [
+   "Calculate the total number of people Conor saw at the beach for the rest of the week by multiplying the average by the number of days (3)."
+  ]
+ },
+ {
+  "planner": "FP",
+  "id": 1274,
+  "leaked": [
+   1.0
+  ],
+  "lines": [
+   "Calculate the total cost of child tickets by multiplying the number of children (1) by the cost of a child ticket ($8)."
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 23,
+  "leaked": [
+   4.0,
+   100.0
+  ],
+  "lines": [
+   "- Time from 1:00 PM to 5:00 PM is 4 hours.",
+   "- Total reduction = 2 cm/hour * 4 hours",
+   "- Initial height = 100 cm (assuming the initial height is 100 cm for a 100 cm tall candle for simplicity)"
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 99,
+  "leaked": [
+   80.0
+  ],
+  "lines": [
+   "- Total current number of potted plants: \\(2 \\times 40 = 80\\)",
+   "- Total number of potted plants remaining: \\(80 - 40 = 40\\)",
+   "- Current number of potted plants: 80"
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 140,
+  "leaked": [
+   100.0
+  ],
+  "lines": [
+   "Multiply the number of semi-automatic cars by 100 to get the percentage."
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 204,
+  "leaked": [
+   12.0,
+   54.0,
+   96.0
+  ],
+  "lines": [
+   "Number of blue pens bought: 6 bags * 9 pens/bag = 54 blue pens",
+   "Number of red pens bought: 2 bags * 6 pens/bag = 12 red pens",
+   "Sum of all pens: 22 + 10 + 54 + 12 = 96 total pens"
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 409,
+  "leaked": [
+   3.0
+  ],
+  "lines": [
+   "Find the number of employees whose contracts did not expire in June by taking 3/4 of the total number of employees hired in May.",
+   "Find the number of employees whose contracts did not expire in June by taking 3/4 of the total number of employees hired in May."
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 446,
+  "leaked": [
+   48.0,
+   50.0
+  ],
+  "lines": [
+   "- Eggs in cases: \\(4 \\text{ dozen} = 4 \\times 12 = 48\\)",
+   "- Total eggs used: \\(48 + 2\\)",
+   "- Total number of eggs: \\(48 + 2 = 50\\)"
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 515,
+  "leaked": [
+   40.0,
+   160.0,
+   320.0
+  ],
+  "lines": [
+   "- Total number of bags: 8 packs * 5 bags per pack = 40 bags",
+   "- Total cost: 40 bags * $4 = $160",
+   "- Total revenue: 40 bags * $8 = $320"
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 554,
+  "leaked": [
+   1.0
+  ],
+  "lines": [
+   "Find the time it takes Ray to swim 1 mile on a hot day.",
+   "Find the time it takes Ray to swim 1 mile on a cold day.",
+   "Calculate the difference in time between a hot day and a cold day for 1 mile."
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 590,
+  "leaked": [
+   1.0
+  ],
+  "lines": [
+   "Number of people invited by the spouses (8 people, each bringing 1 spouse) = 8 * 1",
+   "Total number of people invited = 100 + (100 * 2) + (8 * 1)",
+   "Total number of seats needed = 100 + (100 * 2) + (8 * 1) + (100 * 2) + 8 (for spouses bringing spouses) + 8 (for spouses bringing spouses) + 8 (for spouses bringing spouses) + 8 (for spouses"
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 603,
+  "leaked": [
+   45.0,
+   60.0
+  ],
+  "lines": [
+   "- Amount of chocolate Ruiz makes in one hour = 120 pounds / 2 hours = 60 pounds/hour",
+   "- Amount of chocolate Marissa makes in one hour = 60 pounds/hour * 3/4 = 45 pounds/hour",
+   "- Total amount of chocolate Ruiz makes in 12 hours = 60 pounds/hour"
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 685,
+  "leaked": [
+   6.0
+  ],
+  "lines": [
+   "- 2 kilos of oranges cost $3 * 2 = $6."
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 711,
+  "leaked": [
+   3.0
+  ],
+  "lines": [
+   "Determine the total cost for 3 scoops (2 paid, 1 free).",
+   "Calculate the number of scoops Erin should buy to get at least 3 scoops."
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 881,
+  "leaked": [
+   3.0
+  ],
+  "lines": [
+   "Determine the number of years until she is 3 times her present age.",
+   "Calculate the future age when she is 3 times her present age.",
+   "Determine the number of years until she is 3 times her present age."
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 928,
+  "leaked": [
+   5.0
+  ],
+  "lines": [
+   "Divide the total number of Junebugs by the number of days (5) to find the average per day.",
+   "Divide the total number of Junebugs by the number of days (5) to find the average per day."
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 934,
+  "leaked": [
+   2.0
+  ],
+  "lines": [
+   "Divide the combined total by 2 to get the average total distance."
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 945,
+  "leaked": [
+   0.4,
+   0.6,
+   1.0,
+   6.0,
+   8.0,
+   12.0,
+   40.0
+  ],
+  "lines": [
+   "Calculate the time to swim the remaining 40% of the distance.",
+   "- Time to swim 60% of 20 miles = 0.60 * 20 miles = 12 miles",
+   "**Calculate the time to swim the remaining 40% of the distance.**"
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 957,
+  "leaked": [
+   4.0,
+   6.0
+  ],
+  "lines": [
+   "Find the age of Shawna's father by multiplying Shawna's age by 6.",
+   "Find the age of Shawna's father by adding the age of Shawna to 4 times the age of Shawna."
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 983,
+  "leaked": [
+   25.0
+  ],
+  "lines": [
+   "Size of boots Charlie wears = 5 * 5 = 25",
+   "Average size of boots worn by Charlie and Sophie = (5 + 25) / 2"
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 985,
+  "leaked": [
+   7.0
+  ],
+  "lines": [
+   "Find the number of pretzels the brother eats in a week by multiplying the number eaten in one day by 7.",
+   "Find the number of pretzels the brother eats in a week by multiplying the number eaten in one day by 7."
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 1070,
+  "leaked": [
+   72.0,
+   288.0
+  ],
+  "lines": [
+   "- 6 dozen = 6 * 12 = 72 croissants",
+   "- Total butter needed = 72 pounds",
+   "- Total butter needed = 72 pounds"
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 1105,
+  "leaked": [
+   12.0
+  ],
+  "lines": [
+   "- Annual amount needed = Total amount she needs to save / 12",
+   "- Monthly amount needed = Annual amount needed / 12",
+   "- Number of months needed = Monthly amount needed * 12"
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 1126,
+  "leaked": [
+   1.0,
+   2.0
+  ],
+  "lines": [
+   "- Total distance to fly half the circumference of the Earth = 1/2 * 40,000 km"
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 1238,
+  "leaked": [
+   52.0
+  ],
+  "lines": [
+   "Multiply the weekly cost by 52 to get the yearly cost."
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 1245,
+  "leaked": [
+   2.0
+  ],
+  "lines": [
+   "Find the number of strawberry cubes by dividing the total number of ice cubes by 2 (since the blueberry cubes are 5 times the strawberry cubes minus 4, and we don't know the exact number of strawberry cubes yet)."
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 1284,
+  "leaked": [
+   1.0
+  ],
+  "lines": [
+   "Find the number of children on the second street by adding 1 to the number of children on the first street."
+  ]
+ },
+ {
+  "planner": "Q",
+  "id": 1299,
+  "leaked": [
+   2.0
+  ],
+  "lines": [
+   "- Movie tickets: $7.50 each for herself and her younger sister (2 tickets)",
+   "- Movie tickets: $7.50 * 2",
+   "- Movie tickets: $7.50 * 2"
+  ]
+ }
+]
