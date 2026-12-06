@@ -91,7 +91,7 @@ The analysis takes a few seconds and prints to the terminal; `flag_plans.py` wri
 - the same quantities without the pilot problems, without flagged plans and without cut-off answers;
 - per-pass cut-off rates, tokens, GPU time and answer-reading rules, plan statistics, the overlap of lost problems and the batch-noise check;
 - the 14 problems drawn with seed 0 for the hand comparison of plans, whose labels are in `results/plan_hand_check.json`;
-- a stricter scoring that counts answers found only by the last-number rule as wrong (Section V-D of the paper);
+- two stricter scoring rules (Section IV-D5 of the paper): one counts all answers found only by the last-number rule as wrong; the other keeps such answers only if the output is not cut off and its last non-empty line contains "answer" or "final"; both report the same accuracy and derived metrics with 95% paired-bootstrap intervals;
 - the Stage 1 gap between FP16 and 4-bit direct answers, with its interval and McNemar test, from `results/runs_colab`.
 
 A few supporting numbers come from elsewhere: the finished-answer accuracies and equation checks of Section IV-C from `make_sec67_figures.py`, the pilot results of Appendix D from the notebooks, and the plan-error labels from the hand evaluation in `results/plan_hand_check.json`.
@@ -157,5 +157,4 @@ The runs used these Hugging Face revisions, as recorded in the notebook logs. Th
 
 - GSM8K: `740312add88f781978c0658806c59bc2815b9866`
 - Qwen2.5-3B-Instruct: `aa8e72537993ba99e69dfaafa59ed015b17504d1`
-
 
