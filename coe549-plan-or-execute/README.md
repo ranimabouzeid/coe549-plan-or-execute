@@ -38,7 +38,7 @@ A(P, E) is the accuracy (%) of the pipeline whose planner has precision P and wh
 
 ```
 notebooks/
-  stage0_1_colab_clean.ipynb    clean rerun of Stages 0 and 1: smoke test, kernel check, 4-bit reproduction of [8] (Colab)
+  stage0_1_colab_clean.ipynb    clean rerun of Stages 0 and 1: smoke test, kernel check, 4-bit reproduction of Li et al. [8] (Colab)
   kaggle_main_runs_clean.ipynb  clean rerun of the 3-bit GPTQ build, the pilot and the eight main passes (Kaggle)
   stage0_1_colab.ipynb          record of the original Colab session, with outputs (does not run top to bottom)
   kaggle_main_runs.ipynb        record of the original Kaggle sessions, with outputs and the earlier pilot steps
@@ -51,7 +51,8 @@ results/
                             18:16 UTC, is when the main runs were resumed after a session ended (see below)
   problems.json             the 1,319 GSM8K test problems with gold answers
   pilot_ids.json            the 200 pilot problems
-  pilot_plan2_flagged.json  pilot plans flagged for leakage, with the hand-check fields
+  pilot_plan2_flagged.json  the 50 pilot plans flagged for leakage, with the numbers that triggered each flag
+                            (the verdicts of the hand check are not included; see below)
   flagged_main_ids.json     the 236 test problems with a flagged plan from either planner (recomputed by flag_plans.py)
   plan_hand_check.json      14 hand-checked plan pairs with their error labels
   calibration_texts.json    the 128 C4 calibration windows used by GPTQ
@@ -70,7 +71,7 @@ Each line of a log file is one problem, with the fields `id`, `condition`, `gold
 
 ## Reproducing the results and figures
 
-The logs are enough to reproduce the main quantitative findings, the supporting analyses and the figures without a GPU. With Python 3.10 or newer, open a terminal in the repository folder and run:
+The logs are enough to reproduce the main quantitative findings, the supporting analyses and the figures without a GPU. With Python 3.10 or newer, open a terminal in the folder that contains `scripts/` and `results/` and run:
 
 ```bash
 pip install numpy scipy matplotlib
@@ -91,10 +92,10 @@ The analysis takes a few seconds and prints to the terminal; `flag_plans.py` wri
 - the same quantities without the pilot problems, without flagged plans and without cut-off answers;
 - per-pass cut-off rates, tokens, GPU time and answer-reading rules, plan statistics, the overlap of lost problems and the batch-noise check;
 - the 14 problems drawn with seed 0 for the hand comparison of plans, whose labels are in `results/plan_hand_check.json`;
-- two stricter scoring rules (Section IV-D5 of the paper): one counts all answers found only by the last-number rule as wrong; the other keeps such answers only if the output is not cut off and its last non-empty line contains "answer" or "final"; both report the same accuracy and derived metrics with 95% paired-bootstrap intervals;
+- two stricter scoring rules (Section IV-D5 of the paper): the strictest rule counts all answers found only by the last-number rule as wrong; the keyword check (the "middle rule" of the paper, printed as "Intermediate scoring") keeps such answers only if the output is not cut off and its last non-empty line contains "answer" or "final"; both report the same accuracy and derived metrics with 95% paired-bootstrap intervals;
 - the Stage 1 gap between FP16 and 4-bit direct answers, with its interval and McNemar test, from `results/runs_colab`.
 
-A few supporting numbers come from elsewhere: the finished-answer accuracies and equation checks of Section IV-C from `make_sec67_figures.py`, the pilot results of Appendix D from the notebooks, and the plan-error labels from the hand evaluation in `results/plan_hand_check.json`.
+A few supporting numbers come from elsewhere: the finished-answer accuracies and equation checks of Section IV-C from `make_sec67_figures.py`, the pilot results of Appendix D from the notebooks, and the plan-error labels from the hand evaluation in `results/plan_hand_check.json`. The real-leak rates of Appendix D (2.0% of FP16 and 5.0% of 3-bit pilot plans) come from a hand check of the 50 plans in `results/pilot_plan2_flagged.json`; the verdicts of that check are not included in this repository.
 
 A plan is flagged for leakage when, after step numbers and references such as "step 2" are removed, it contains a number that does not appear in the problem, as digits or as a number word. This is the rule of the `LEAK-V2` cell of the Kaggle notebook; `scripts/flag_plans.py` applies it to the plan logs and also prints the pilot rates of Appendix D (12.0% for FP16 and 13.0% for 3-bit plans).
 
@@ -157,4 +158,8 @@ The runs used these Hugging Face revisions, as recorded in the notebook logs. Th
 
 - GSM8K: `740312add88f781978c0658806c59bc2815b9866`
 - Qwen2.5-3B-Instruct: `aa8e72537993ba99e69dfaafa59ed015b17504d1`
+
+## Reference
+
+[8] Z. Li et al., "Quantization meets reasoning: Exploring and mitigating degradation of low-bit LLMs in mathematical reasoning," in Proc. Int. Conf. Learn. Represent. (ICLR), 2026. https://arxiv.org/abs/2505.11574
 
